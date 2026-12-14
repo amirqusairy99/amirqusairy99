@@ -1,6 +1,6 @@
 # About Me
 
-![Header](https://github.com/user-attachments/assets/e1beb26e-4e58-417f-a333-3e187469096d)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&pause=1000&width=435&lines=Welcome+to+my+profile!;I'm+Amir+and+Lets+Collaborate!)](https://git.io/typing-svg)
 
 > "Keep it simple. Make it work. Improve it later."
 
